@@ -1,6 +1,6 @@
 # Spotify Clone
 
-A simple Spotify-like web player UI built with plain HTML, CSS, and JavaScript. It recreates the look and feel of the Spotify Web Player home screen, with a sidebar library, scrollable content sections, and a persistent bottom music player bar.
+A simple Spotify-like web player UI built with plain HTML and CSS. It recreates the look and feel of the Spotify Web Player home screen, with a sidebar library, scrollable content sections, and a persistent bottom music player bar.
 
 ## Features
 
@@ -20,7 +20,6 @@ A simple Spotify-like web player UI built with plain HTML, CSS, and JavaScript. 
 
 - HTML5 (index.html)
 - CSS3 (styles.css)
-- Optional JavaScript for horizontal scrolling and player interactions (script.js)
 - Icons from Font Awesome and Google Material Icons
 - Google Fonts (Poppins, Roboto)
 
@@ -44,7 +43,6 @@ Then open:
 
 - `index.html` - Main page layout and sections
 - `styles.css` - All layout, typography, and theme styles
-- `script.js` - Scroll helpers and future interactive behavior
 - `assets/` - Images and icons (logo, card images, player icons)
 
 ## Notes

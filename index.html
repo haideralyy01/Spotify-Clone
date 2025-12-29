@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="./assets2/logo.png">
+    <link rel="icon" href="./assets/logo.png">
     <title>Spotify - Web Player: Music for everyone</title>
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -15,12 +15,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
     <!-- Custom Styles -->
     <link rel="stylesheet" href="styles.css">
-    <!-- Custom Scripts -->
-    <script src="script.js" defer></script>
 </head>
 <body>
     <div class="nav-bar">
-        <img src="./assets2/logo.png" alt="Spotify" class="nav-logo" />
+        <img src="./assets/logo.png" alt="Spotify" class="nav-logo" />
         <div class="search-bar">
             <div class="home-btn">
                 <i class="fas fa-home"></i>
@@ -85,12 +83,10 @@
 
         <div class="main-content">
             <div class="trending-section">
+                <div class="section-arrows left"><i class="fas fa-chevron-left"></i></div>
+                <div class="section-arrows right"><i class="fas fa-chevron-right"></i></div>
                 <div class="section-header">
                     <h2 class="section-title">Trending Songs</h2>
-                    <div class="scroll-buttons">
-                        <button class="scroll-btn" onclick="scrollLeft()"><i class="fas fa-chevron-left"></i></button>
-                        <button class="scroll-btn" onclick="scrollRight()"><i class="fas fa-chevron-right"></i></button>
-                    </div>
                 </div>
                 <div class="songs-container" id="songsContainer">
                     <div class="songs-grid">
@@ -119,12 +115,10 @@
             </div>
             
             <div class="artists-section">
+                <div class="section-arrows left"><i class="fas fa-chevron-left"></i></div>
+                <div class="section-arrows right"><i class="fas fa-chevron-right"></i></div>
                 <div class="section-header">
                     <h2 class="section-title">Popular Artists</h2>
-                    <div class="scroll-buttons">
-                        <button class="scroll-btn" onclick="scrollArtistsLeft()"><i class="fas fa-chevron-left"></i></button>
-                        <button class="scroll-btn" onclick="scrollArtistsRight()"><i class="fas fa-chevron-right"></i></button>
-                    </div>
                 </div>
                 <div class="artists-container" id="artistsContainer">
                     <div class="artists-grid">
@@ -145,12 +139,10 @@
             </div>
             
             <div class="albums-section">
+                <div class="section-arrows left"><i class="fas fa-chevron-left"></i></div>
+                <div class="section-arrows right"><i class="fas fa-chevron-right"></i></div>
                 <div class="section-header">
                     <h2 class="section-title">Popular Albums & Singles</h2>
-                    <div class="scroll-buttons">
-                        <button class="scroll-btn" onclick="scrollAlbumsLeft()"><i class="fas fa-chevron-left"></i></button>
-                        <button class="scroll-btn" onclick="scrollAlbumsRight()"><i class="fas fa-chevron-right"></i></button>
-                    </div>
                 </div>
                 <div class="albums-container" id="albumsContainer">
                     <div class="albums-grid">
@@ -179,12 +171,10 @@
             </div>
             
             <div class="radio-section">
+                <div class="section-arrows left"><i class="fas fa-chevron-left"></i></div>
+                <div class="section-arrows right"><i class="fas fa-chevron-right"></i></div>
                 <div class="section-header">
                     <h2 class="section-title">Popular Radio</h2>
-                    <div class="scroll-buttons">
-                        <button class="scroll-btn" onclick="scrollRadioLeft()"><i class="fas fa-chevron-left"></i></button>
-                        <button class="scroll-btn" onclick="scrollRadioRight()"><i class="fas fa-chevron-right"></i></button>
-                    </div>
                 </div>
                 <div class="radio-container" id="radioContainer">
                     <div class="radio-grid">
@@ -203,12 +193,10 @@
             </div>
             
             <div class="charts-section">
+                <div class="section-arrows left"><i class="fas fa-chevron-left"></i></div>
+                <div class="section-arrows right"><i class="fas fa-chevron-right"></i></div>
                 <div class="section-header">
                     <h2 class="section-title">Featured Charts</h2>
-                    <div class="scroll-buttons">
-                        <button class="scroll-btn" onclick="scrollChartsLeft()"><i class="fas fa-chevron-left"></i></button>
-                        <button class="scroll-btn" onclick="scrollChartsRight()"><i class="fas fa-chevron-right"></i></button>
-                    </div>
                 </div>
                 <div class="charts-container" id="chartsContainer">
                     <div class="charts-grid">
@@ -275,11 +263,11 @@
         
         <div class="player-center">
             <div class="player-controls">
-                <button class="control-btn"><img src="./assets2/player_icon1.png" alt="Shuffle"></button>
-                <button class="control-btn"><img src="./assets2/backward_icon.png" alt="Previous"></button>
+                <button class="control-btn"><img src="./assets/player_icon1.png" alt="Shuffle"></button>
+                <button class="control-btn"><img src="./assets/backward_icon.png" alt="Previous"></button>
                 <button class="control-btn play-btn"><i class="fas fa-play"></i></button>
-                <button class="control-btn"><img src="./assets2/forward_icon.png" alt="Next"></button>
-                <button class="control-btn"><img src="./assets2/player_icon4.png" alt="Repeat"></button>
+                <button class="control-btn"><img src="./assets/forward_icon.png" alt="Next"></button>
+                <button class="control-btn"><img src="./assets/player_icon4.png" alt="Repeat"></button>
             </div>
             <div class="progress-bar">
                 <span class="time-text">1:23</span>
@@ -291,8 +279,8 @@
         </div>
         
         <div class="player-right">
-            <button class="volume-btn"><img src="./assets2/player_icon2.png" alt="Queue"></button>
-            <button class="volume-btn"><img src="./assets2/player_icon5.png" alt="Devices"></button>
+            <button class="volume-btn"><img src="./assets/player_icon2.png" alt="Queue"></button>
+            <button class="volume-btn"><img src="./assets/player_icon5.png" alt="Devices"></button>
             <button class="volume-btn"><i class="fas fa-volume-up"></i></button>
             <div class="volume-bar">
                 <div class="volume-fill"></div>
