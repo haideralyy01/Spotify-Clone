@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./assets2/logo.png">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Icons -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Custom Scripts -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="nav-bar">
+        <img src="./assets2/logo.png" alt="Spotify" class="nav-logo" />
+        <div class="search-bar">
+            <div class="home-btn">
+                <i class="fas fa-home"></i>
+            </div>
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="What do you want to play?" />
+            </div>
+        </div>
+        <div class="nav-links">
+            <span class="nav-link">Premium</span>
+            <span class="nav-link">Support</span>
+            <span class="nav-link">Download</span>
+        </div>
+        <div class="nav-divider"></div>
+        <div class="install-app">
+            <i class="fas fa-download"></i>
+            <span>Install App</span>
+        </div>
+        <span class="signup-text">Sign up</span>
+        <button class="login-btn">Log in</button>
+    </div>
+
+    <div id="app">
+        <div class="side-bar">
+            <div class="library-header">
+                <div class="library-body">
+                    <h1 class="library">Your Library</h1>
+                    <div class="plus">
+                        <i class="fas fa-plus"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="playlist">
+                <span>Create your first playlist</span>
+                <span>It's easy, we'll help you</span>
+                <button class="create-playlist-btn">Create Playlist</button>
+            </div>
+            <div class="playlist">
+                <span>Let's find some podcasts to follow</span>
+                <span>We'll keep you updated on new episodes</span>
+                <button class="create-playlist-btn">Browse Podcasts</button>
+            </div>
+            <div class="sidebar-footer">
+                <div class="footer-row">
+                    <a href="#">Legal</a>
+                    <a href="#">Privacy Center</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+                <div class="footer-row">
+                    <a href="#">Cookies</a>
+                    <a href="#">About Ads</a>
+                    <a href="#">Accessibility</a>
+                </div>
+                <a href="#" class="cookie-link">Cookies</a>
+                <button class="language-btn">
+                    <i class="fas fa-globe"></i>
+                    English
+                </button>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="trending-section">
+                <div class="section-header">
+                    <h2 class="section-title">Trending Songs</h2>
+                    <div class="scroll-buttons">
+                        <button class="scroll-btn" onclick="scrollLeft()"><i class="fas fa-chevron-left"></i></button>
+                        <button class="scroll-btn" onclick="scrollRight()"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+                <div class="songs-container" id="songsContainer">
+                    <div class="songs-grid">
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Blinding Lights</div><div class="song-artist">The Weeknd</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Shape of You</div><div class="song-artist">Ed Sheeran</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Bad Habits</div><div class="song-artist">Ed Sheeran</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Stay</div><div class="song-artist">The Kid LAROI, Justin Bieber</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Good 4 U</div><div class="song-artist">Olivia Rodrigo</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Levitating</div><div class="song-artist">Dua Lipa</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Watermelon Sugar</div><div class="song-artist">Harry Styles</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Peaches</div><div class="song-artist">Justin Bieber</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Drivers License</div><div class="song-artist">Olivia Rodrigo</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Positions</div><div class="song-artist">Ariana Grande</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Mood</div><div class="song-artist">24kGoldn ft. iann dior</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Savage Love</div><div class="song-artist">Jawsh 685 x Jason Derulo</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Dynamite</div><div class="song-artist">BTS</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Rockstar</div><div class="song-artist">DaBaby ft. Roddy Ricch</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Circles</div><div class="song-artist">Post Malone</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Don't Start Now</div><div class="song-artist">Dua Lipa</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Sunflower</div><div class="song-artist">Post Malone & Swae Lee</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Someone You Loved</div><div class="song-artist">Lewis Capaldi</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Memories</div><div class="song-artist">Maroon 5</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Old Town Road</div><div class="song-artist">Lil Nas X ft. Billy Ray Cyrus</div></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="artists-section">
+                <div class="section-header">
+                    <h2 class="section-title">Popular Artists</h2>
+                    <div class="scroll-buttons">
+                        <button class="scroll-btn" onclick="scrollArtistsLeft()"><i class="fas fa-chevron-left"></i></button>
+                        <button class="scroll-btn" onclick="scrollArtistsRight()"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+                <div class="artists-container" id="artistsContainer">
+                    <div class="artists-grid">
+                        <div class="artist-card"><div class="artist-image">Artist</div><div class="artist-name">The Weeknd</div><div class="artist-type">Artist</div></div>
+                        <div class="artist-card"><div class="artist-image">Artist</div><div class="artist-name">Ed Sheeran</div><div class="artist-type">Artist</div></div>
+                        <div class="artist-card"><div class="artist-image">Artist</div><div class="artist-name">Olivia Rodrigo</div><div class="artist-type">Artist</div></div>
+                        <div class="artist-card"><div class="artist-image">Artist</div><div class="artist-name">Dua Lipa</div><div class="artist-type">Artist</div></div>
+                        <div class="artist-card"><div class="artist-image">Artist</div><div class="artist-name">Harry Styles</div><div class="artist-type">Artist</div></div>
+                        <div class="artist-card"><div class="artist-image">Artist</div><div class="artist-name">Justin Bieber</div><div class="artist-type">Artist</div></div>
+                        <div class="artist-card"><div class="artist-image">Artist</div><div class="artist-name">Ariana Grande</div><div class="artist-type">Artist</div></div>
+                        <div class="artist-card"><div class="artist-image">Artist</div><div class="artist-name">Post Malone</div><div class="artist-type">Artist</div></div>
+                        <div class="artist-card"><div class="artist-image">Artist</div><div class="artist-name">BTS</div><div class="artist-type">Artist</div></div>
+                        <div class="artist-card"><div class="artist-image">Artist</div><div class="artist-name">Taylor Swift</div><div class="artist-type">Artist</div></div>
+                        <div class="artist-card"><div class="artist-image">Artist</div><div class="artist-name">Billie Eilish</div><div class="artist-type">Artist</div></div>
+                        <div class="artist-card"><div class="artist-image">Artist</div><div class="artist-name">Drake</div><div class="artist-type">Artist</div></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="albums-section">
+                <div class="section-header">
+                    <h2 class="section-title">Popular Albums & Singles</h2>
+                    <div class="scroll-buttons">
+                        <button class="scroll-btn" onclick="scrollAlbumsLeft()"><i class="fas fa-chevron-left"></i></button>
+                        <button class="scroll-btn" onclick="scrollAlbumsRight()"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+                <div class="albums-container" id="albumsContainer">
+                    <div class="albums-grid">
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">After Hours</div><div class="song-artist">The Weeknd</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">÷ (Divide)</div><div class="song-artist">Ed Sheeran</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">SOUR</div><div class="song-artist">Olivia Rodrigo</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Future Nostalgia</div><div class="song-artist">Dua Lipa</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Fine Line</div><div class="song-artist">Harry Styles</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Justice</div><div class="song-artist">Justin Bieber</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Positions</div><div class="song-artist">Ariana Grande</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Hollywood's Bleeding</div><div class="song-artist">Post Malone</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">BE</div><div class="song-artist">BTS</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">folklore</div><div class="song-artist">Taylor Swift</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">As It Was</div><div class="song-artist">Harry Styles</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Heat Waves</div><div class="song-artist">Glass Animals</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Anti-Hero</div><div class="song-artist">Taylor Swift</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Unholy</div><div class="song-artist">Sam Smith ft. Kim Petras</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Bad Habit</div><div class="song-artist">Steve Lacy</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">About Damn Time</div><div class="song-artist">Lizzo</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Running Up That Hill</div><div class="song-artist">Kate Bush</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">I'm Good (Blue)</div><div class="song-artist">David Guetta & Bebe Rexha</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Flowers</div><div class="song-artist">Miley Cyrus</div></div>
+                        <div class="song-card"><div class="song-image">Album Art</div><div class="song-title">Creepin'</div><div class="song-artist">Metro Boomin, The Weeknd, 21 Savage</div></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="radio-section">
+                <div class="section-header">
+                    <h2 class="section-title">Popular Radio</h2>
+                    <div class="scroll-buttons">
+                        <button class="scroll-btn" onclick="scrollRadioLeft()"><i class="fas fa-chevron-left"></i></button>
+                        <button class="scroll-btn" onclick="scrollRadioRight()"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+                <div class="radio-container" id="radioContainer">
+                    <div class="radio-grid">
+                        <div class="song-card"><div class="song-image">Radio</div><div class="song-title">Today's Top Hits</div><div class="song-artist">The most played songs</div></div>
+                        <div class="song-card"><div class="song-image">Radio</div><div class="song-title">RapCaviar</div><div class="song-artist">New music and big tracks</div></div>
+                        <div class="song-card"><div class="song-image">Radio</div><div class="song-title">All Out 2010s</div><div class="song-artist">The biggest songs of the 2010s</div></div>
+                        <div class="song-card"><div class="song-image">Radio</div><div class="song-title">Rock Classics</div><div class="song-artist">Rock legends & epic songs</div></div>
+                        <div class="song-card"><div class="song-image">Radio</div><div class="song-title">Chill Hits</div><div class="song-artist">Kick back to the best new</div></div>
+                        <div class="song-card"><div class="song-image">Radio</div><div class="song-title">Viva Latino</div><div class="song-artist">Today's Latin hits</div></div>
+                        <div class="song-card"><div class="song-image">Radio</div><div class="song-title">Peaceful Piano</div><div class="song-artist">Relax and indulge</div></div>
+                        <div class="song-card"><div class="song-image">Radio</div><div class="song-title">Deep Focus</div><div class="song-artist">Keep calm and focus</div></div>
+                        <div class="song-card"><div class="song-image">Radio</div><div class="song-title">Jazz Vibes</div><div class="song-artist">The original chill</div></div>
+                        <div class="song-card"><div class="song-image">Radio</div><div class="song-title">Indie Pop</div><div class="song-artist">New and approved indie</div></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="charts-section">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Charts</h2>
+                    <div class="scroll-buttons">
+                        <button class="scroll-btn" onclick="scrollChartsLeft()"><i class="fas fa-chevron-left"></i></button>
+                        <button class="scroll-btn" onclick="scrollChartsRight()"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+                <div class="charts-container" id="chartsContainer">
+                    <div class="charts-grid">
+                        <div class="song-card"><div class="song-image">Chart</div><div class="song-title">Top 50 - Global</div><div class="song-artist">Your daily update</div></div>
+                        <div class="song-card"><div class="song-image">Chart</div><div class="song-title">Top 50 - USA</div><div class="song-artist">Your daily update</div></div>
+                        <div class="song-card"><div class="song-image">Chart</div><div class="song-title">Viral 50 - Global</div><div class="song-artist">Your daily update</div></div>
+                        <div class="song-card"><div class="song-image">Chart</div><div class="song-title">Top Songs - Global</div><div class="song-artist">Your weekly update</div></div>
+                        <div class="song-card"><div class="song-image">Chart</div><div class="song-title">New Music Friday</div><div class="song-artist">The best new music</div></div>
+                        <div class="song-card"><div class="song-image">Chart</div><div class="song-title">Discover Weekly</div><div class="song-artist">Your weekly mixtape</div></div>
+                        <div class="song-card"><div class="song-image">Chart</div><div class="song-artist">Catch all the latest</div></div>
+                        <div class="song-card"><div class="song-image">Chart</div><div class="song-title">Daily Mix 1</div><div class="song-artist">Made for you</div></div>
+                        <div class="song-card"><div class="song-image">Chart</div><div class="song-title">Liked Songs</div><div class="song-artist">Your favorite tracks</div></div>
+                        <div class="song-card"><div class="song-image">Chart</div><div class="song-title">Recently Played</div><div class="song-artist">Jump back in</div></div>
+                    </div>
+                </div>
+            </div>
+            
+            <footer class="main-footer">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h3>Company</h3>
+                        <a href="#">About</a>
+                        <a href="#">Jobs</a>
+                        <a href="#">For the Record</a>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Communities</h3>
+                        <a href="#">For Artists</a>
+                        <a href="#">Developers</a>
+                        <a href="#">Advertising</a>
+                        <a href="#">Investors</a>
+                        <a href="#">Vendors</a>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Useful links</h3>
+                        <a href="#">Support</a>
+                        <a href="#">Web Player</a>
+                        <a href="#">Free Mobile App</a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div class="footer-links">
+                        <a href="#">Legal</a>
+                        <a href="#">Privacy Center</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Cookies</a>
+                        <a href="#">About Ads</a>
+                        <a href="#">Accessibility</a>
+                    </div>
+                    <p>&copy; 2024 Spotify AB</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+    <div class="player-bar">
+        <div class="player-left">
+            <div class="current-track-image"></div>
+            <div class="current-track-info">
+                <div class="current-track-title">Song Title</div>
+                <div class="current-track-artist">Artist Name</div>
+            </div>
+            <button class="like-btn"><i class="far fa-heart"></i></button>
+        </div>
+        
+        <div class="player-center">
+            <div class="player-controls">
+                <button class="control-btn"><img src="./assets2/player_icon1.png" alt="Shuffle"></button>
+                <button class="control-btn"><img src="./assets2/backward_icon.png" alt="Previous"></button>
+                <button class="control-btn play-btn"><i class="fas fa-play"></i></button>
+                <button class="control-btn"><img src="./assets2/forward_icon.png" alt="Next"></button>
+                <button class="control-btn"><img src="./assets2/player_icon4.png" alt="Repeat"></button>
+            </div>
+            <div class="progress-bar">
+                <span class="time-text">1:23</span>
+                <div class="progress-track">
+                    <div class="progress-fill"></div>
+                </div>
+                <span class="time-text">3:45</span>
+            </div>
+        </div>
+        
+        <div class="player-right">
+            <button class="volume-btn"><img src="./assets2/player_icon2.png" alt="Queue"></button>
+            <button class="volume-btn"><img src="./assets2/player_icon5.png" alt="Devices"></button>
+            <button class="volume-btn"><i class="fas fa-volume-up"></i></button>
+            <div class="volume-bar">
+                <div class="volume-fill"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
